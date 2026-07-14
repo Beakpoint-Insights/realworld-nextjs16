@@ -1,0 +1,16 @@
+name: realworld-nextjs16
+id: ari:cloud:compass:5fce4cfe-d9f7-426b-a473-fb0e6f7431df:component/da63e7b3-f9d2-4bf1-9d94-b41c639cd631/81eaaf63-321d-4956-93ae-d73241bfe8c9
+description: nextjs16, RHF, server component and server action
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/Beakpoint-Insights/realworld-nextjs16
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
